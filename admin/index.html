@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portfolio Admin — Abdulrahman Hassan</title>
+<title>Portfolio Admin — Abdulrahman Mostafa Hassan</title>
 <meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%2310B981'/%3E%3Ctext x='32' y='43' font-family='Arial' font-size='24' font-weight='800' fill='white' text-anchor='middle'%3E⚙︎%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -504,7 +504,7 @@ body{letter-spacing:-.005em}
       <span class="sp-orbit"><i></i></span><span class="sp-orbit sp-t2"><i></i></span><span class="sp-orbit sp-t3"><i></i></span>
       <b class="ini">AH</b>
     </div>
-    <div class="sp-name" aria-label="Abdulrahman Hassan"></div>
+    <div class="sp-name" aria-label="Abdulrahman Mostafa Hassan"></div>
     <div class="sp-sub">Admin Panel</div>
     <div class="sp-bar"><i id="spBar"></i></div>
   </div>
@@ -516,7 +516,7 @@ body{letter-spacing:-.005em}
       t0=Date.now(),MIN=1800,MAX=4000,done=false;
   document.documentElement.classList.add('splashing');
   var nm=el.querySelector('.sp-name');
-  'Abdulrahman Hassan'.split('').forEach(function(ch,i){var sp=document.createElement('span');sp.setAttribute('aria-hidden','true');
+  'Abdulrahman Mostafa Hassan'.split('').forEach(function(ch,i){var sp=document.createElement('span');sp.setAttribute('aria-hidden','true');
     if(ch===' '){sp.className='sp-gap'}else{sp.textContent=ch}sp.style.setProperty('--i',i);nm.appendChild(sp)});
   var p=10,iv=setInterval(function(){p=Math.min(p+Math.random()*18,90);bar.style.width=p+'%'},180);
   function hide(){
@@ -969,7 +969,7 @@ function notify(title,body,tab,kind){
 }
 function updateTitle(){
   const unread=MESSAGES.filter(m=>!m.read).length, n=unread+unseenVisits;
-  document.title=(n?`(${n}) `:'')+'Portfolio Admin — Abdulrahman Hassan';
+  document.title=(n?`(${n}) `:'')+'Portfolio Admin — Abdulrahman Mostafa Hassan';
   const vb=$('visitBadge');vb.style.display=unseenVisits?'inline-block':'none';vb.textContent=unseenVisits;
 }
 function syncNotifBtn(){
