@@ -3,6 +3,44 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* ============================================================
+   SITE CONFIG — change values HERE, nothing else.
+   They are applied to the title, link-preview tags, splash,
+   nav brand, hero, footer and image alt text.
+   (Crawlers that don't run JS read the static <meta> copies
+   in this <head> — keep those in step if you rename.)
+   ============================================================ */
+window.SITE={
+  name:        'Abdulrahman Mostafa Hassan',
+  initials:    'AM',                        /* empty = first + last initial */
+  role:        'Senior Android Engineer',
+  url:         'https://abdulrahmanmhsn.github.io/portoflio/',
+  description: 'Senior Android engineer. 15+ apps delivered, 11 published across KSA, Egypt and UAE, 60K+ downloads.',
+  summary:     '15+ apps delivered, 11 published. 60K+ downloads.'
+};
+(function(){
+  var S=window.SITE,w=S.name.trim().split(/\s+/);
+  S.initials=S.initials||(w[0].charAt(0)+w[w.length-1].charAt(0)).toUpperCase();
+  S.title=S.name+' \u2014 '+S.role;
+  function meta(sel,val){var m=document.querySelector(sel);if(m)m.setAttribute('content',val)}
+  function apply(){
+    document.title=S.title;
+    meta('meta[name="description"]',S.description);
+    meta('meta[property="og:title"]',S.title);meta('meta[name="twitter:title"]',S.title);
+    meta('meta[property="og:site_name"]',S.name);meta('meta[property="og:url"]',S.url);
+    meta('meta[property="og:description"]',S.summary);meta('meta[name="twitter:description"]',S.summary);
+    document.querySelectorAll('[data-site="name"]').forEach(function(e){e.textContent=S.name});
+    document.querySelectorAll('[data-site="initials"]').forEach(function(e){e.textContent=S.initials});
+    var b=document.querySelector('.brand');if(b)b.setAttribute('aria-label',S.name+' \u2014 home');
+    var sp=document.querySelector('.sp-name');
+    if(sp){sp.setAttribute('aria-label',S.name);sp.textContent='';
+      S.name.split('').forEach(function(ch,i){var e=document.createElement('span');
+        if(ch===' ')e.className='gap';else e.textContent=ch;e.setAttribute('aria-hidden','true');e.style.setProperty('--i',i);sp.appendChild(e)})}
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
+})();
+</script>
 <title>Abdulrahman Mostafa Hassan — Senior Android Engineer</title>
 <meta name="description" content="Senior Android engineer. 15+ apps delivered, 11 published across KSA, Egypt and UAE, 60K+ downloads.">
 <meta name="theme-color" content="#0B0D10" id="metaTheme">
@@ -12,18 +50,11 @@
 <meta property="og:title" content="Abdulrahman Mostafa Hassan — Senior Android Engineer">
 <meta property="og:description" content="15+ apps delivered, 11 published. 60K+ downloads.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://www.eng-ahmedsayed.com/">
+<meta property="og:url" content="https://abdulrahmanmhsn.github.io/portoflio/">
 <meta property="og:site_name" content="Abdulrahman Mostafa Hassan">
-<meta property="og:image" content="https://www.eng-ahmedsayed.com/og-image.jpg">
-<meta property="og:image:secure_url" content="https://www.eng-ahmedsayed.com/og-image.jpg">
-<meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Abdulrahman Mostafa Hassan — Senior Android Engineer">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Abdulrahman Mostafa Hassan — Senior Android Engineer">
 <meta name="twitter:description" content="15+ apps delivered, 11 published. 60K+ downloads.">
-<meta name="twitter:image" content="https://www.eng-ahmedsayed.com/og-image.jpg">
 <link id="favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2334D399'/%3E%3Cstop offset='1' stop-color='%2310B981'/%3E%3C/linearGradient%3E%3ClinearGradient id='s' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='.35' stop-color='%23fff' stop-opacity='0'/%3E%3Cstop offset='.5' stop-color='%23fff' stop-opacity='.35'/%3E%3Cstop offset='.65' stop-color='%23fff' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url%28%23g%29'/%3E%3Crect width='64' height='64' rx='16' fill='url%28%23s%29'/%3E%3Ctext x='32' y='42' font-family='Arial%2CHelvetica%2Csans-serif' font-size='25' font-weight='800' letter-spacing='-0.5' fill='%2304261A' text-anchor='middle'%3EAH%3C/text%3E%3C/svg%3E">
 <script src="/img/p/manifest.js"></script>
 <link rel="preconnect" href="https://firestore.googleapis.com" crossorigin>
@@ -571,9 +602,9 @@ img{-webkit-user-drag:none;user-select:none}
     <div class="sp-logo">
       <span class="sp-ring"></span><span class="sp-ring2"></span>
       <span class="sp-orbit"><i></i></span><span class="sp-orbit sp-t2"><i></i></span>
-      <b class="sp-tile ini">AM</b>
+      <b class="sp-tile ini" data-site="initials">AM</b>
     </div>
-    <div class="sp-name" aria-label="Abdulrahman Mostafa Hassan"><span aria-hidden="true" style="--i:0">A</span><span aria-hidden="true" style="--i:1">b</span><span aria-hidden="true" style="--i:2">d</span><span aria-hidden="true" style="--i:3">u</span><span aria-hidden="true" style="--i:4">l</span><span aria-hidden="true" style="--i:5">r</span><span aria-hidden="true" style="--i:6">a</span><span aria-hidden="true" style="--i:7">h</span><span aria-hidden="true" style="--i:8">m</span><span aria-hidden="true" style="--i:9">a</span><span aria-hidden="true" style="--i:10">n</span><span class="gap" aria-hidden="true"></span><span aria-hidden="true" style="--i:12">H</span><span aria-hidden="true" style="--i:13">a</span><span aria-hidden="true" style="--i:14">s</span><span aria-hidden="true" style="--i:15">s</span><span aria-hidden="true" style="--i:16">a</span><span aria-hidden="true" style="--i:17">n</span></div>
+    <div class="sp-name" aria-label="Abdulrahman Mostafa Hassan"><span aria-hidden="true" style="--i:0">A</span><span aria-hidden="true" style="--i:1">b</span><span aria-hidden="true" style="--i:2">d</span><span aria-hidden="true" style="--i:3">u</span><span aria-hidden="true" style="--i:4">l</span><span aria-hidden="true" style="--i:5">r</span><span aria-hidden="true" style="--i:6">a</span><span aria-hidden="true" style="--i:7">h</span><span aria-hidden="true" style="--i:8">m</span><span aria-hidden="true" style="--i:9">a</span><span aria-hidden="true" style="--i:10">n</span><span class="gap" aria-hidden="true"></span><span aria-hidden="true" style="--i:12">M</span><span aria-hidden="true" style="--i:13">o</span><span aria-hidden="true" style="--i:14">s</span><span aria-hidden="true" style="--i:15">t</span><span aria-hidden="true" style="--i:16">a</span><span aria-hidden="true" style="--i:17">f</span><span aria-hidden="true" style="--i:18">a</span><span class="gap" aria-hidden="true"></span><span aria-hidden="true" style="--i:20">H</span><span aria-hidden="true" style="--i:21">a</span><span aria-hidden="true" style="--i:22">s</span><span aria-hidden="true" style="--i:23">s</span><span aria-hidden="true" style="--i:24">a</span><span aria-hidden="true" style="--i:25">n</span></div>
     <div class="sp-sub">Senior Android Engineer</div>
     <div class="sp-bar"><i id="spBar"></i></div>
   </div>
@@ -610,7 +641,7 @@ img{-webkit-user-drag:none;user-select:none}
 <!-- NAV -->
 <header class="nav" id="nav">
   <div class="nav-in">
-    <a class="brand" href="#top" aria-label="Abdulrahman Mostafa Hassan — home"><span class="brand-mark">AM</span><span>Abdulrahman Mostafa Hassan</span></a>
+    <a class="brand" href="#top" aria-label="Abdulrahman Mostafa Hassan — home"><span class="brand-mark" data-site="initials">AM</span><span data-site="name">Abdulrahman Mostafa Hassan</span></a>
     <nav class="links" id="links" aria-label="Main">
       <a href="#work" data-i18n="nav_work">Work</a>
       <a href="#skills" data-i18n="nav_skills" id="navSkills" hidden>Skills</a>
@@ -650,9 +681,9 @@ img{-webkit-user-drag:none;user-select:none}
       </div>
 
       <div class="card b-me enter lift" style="--d:.15s">
-        <div class="avatar" id="avatar"><i class="av-ring" aria-hidden="true"></i><i class="av-ring r2" aria-hidden="true"></i><span class="ini">AM</span></div>
+        <div class="avatar" id="avatar"><i class="av-ring" aria-hidden="true"></i><i class="av-ring r2" aria-hidden="true"></i><span class="ini" data-site="initials">AM</span></div>
         <div>
-          <div class="me-name">Abdulrahman Mostafa Hassan</div>
+          <div class="me-name" data-site="name">Abdulrahman Mostafa Hassan</div>
           <div class="me-role" data-i18n="role">Senior Android Engineer</div>
         </div>
         <div class="me-row">
@@ -749,7 +780,7 @@ img{-webkit-user-drag:none;user-select:none}
   <div class="wrap">
     <div class="f-big rv" data-i18n="ft_big">Built to ship.</div>
     <div class="f-in">
-      <span>© <span id="year"></span> Abdulrahman Mostafa Hassan · <span data-i18n="ft_a">Senior Android Engineer</span></span>
+      <span>© <span id="year"></span> <span data-site="name">Abdulrahman Mostafa Hassan</span> · <span data-i18n="ft_a">Senior Android Engineer</span></span>
       <a href="#top" class="btn btn-g btn-sm" id="footTop" data-i18n="top">Back to top ↑</a>
     </div>
   </div>
@@ -1144,12 +1175,12 @@ if(lang()==='ar')applyLang();
   try{
     const s=await getDoc(doc(db,'settings','app'));
     if(s.exists()){const v=s.data();
-      {const w=String(v.name?.en||'').trim().split(/\s+/).filter(Boolean);if(w.length){const i=(w[0][0]+(w.length>1?w[w.length-1][0]:'')).toUpperCase();$$('.ini,.brand-mark').forEach(e=>e.textContent=i);const fv=$('#favicon');if(fv)fv.href=fv.href.replace(/%3E[A-Za-z]{1,3}%3C\/text/,'%3E'+i+'%3C/text')}}
+      {const w=String(v.name?.en||'').trim().split(/\s+/).filter(Boolean);if(w.length){const i=(window.SITE&&SITE.initials)||(w[0][0]+(w.length>1?w[w.length-1][0]:'')).toUpperCase();$$('.ini,.brand-mark').forEach(e=>e.textContent=i);const fv=$('#favicon');if(fv)fv.href=fv.href.replace(/%3E[A-Za-z]{1,3}%3C\/text/,'%3E'+i+'%3C/text')}}
       if(v.aboutText?.en)EN.lede=esc(v.aboutText.en);
       if(v.aboutText?.ar)AR.lede=esc(v.aboutText.ar);
       $('#lede').innerHTML=T('lede');
       const photo=safeUrl(v.portfolioImage||v.personalImage||v.heroImageUrl);
-      if(photo){const im=new Image();im.alt='Abdulrahman Mostafa Hassan';im.decoding='async';im.onload=()=>im.classList.add('ok');im.src=photo;$('#avatar').appendChild(im)}
+      if(photo){const im=new Image();im.alt=(window.SITE&&SITE.name)||'Abdulrahman Mostafa Hassan';im.decoding='async';im.onload=()=>im.classList.add('ok');im.src=photo;$('#avatar').appendChild(im)}
       
       if(v.phone){let d=String(v.phone).replace(/\D/g,'').replace(/^0+/,'');if(!d.startsWith('20'))d='20'+d;
         if(/^\d{10,15}$/.test(d)){$$('.wa-link').forEach(a=>a.href='https://wa.me/'+d);$('#callBtn').href='tel:+'+d}}
