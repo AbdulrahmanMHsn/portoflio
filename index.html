@@ -4,25 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script>
-/* ============================================================
-   SITE CONFIG — change values HERE, nothing else.
-   They are applied to the title, link-preview tags, splash,
-   nav brand, hero, footer and image alt text.
-   (Crawlers that don't run JS read the static <meta> copies
-   in this <head> — keep those in step if you rename.)
-   ============================================================ */
-window.SITE={
-  name:        'Abdulrahman Mostafa Hassan',
-  initials:    'AM',                        /* empty = first + last initial */
-  role:        'Senior Mobile Engineer',
-  url:         'https://abdulrahmanmhsn.github.io/portoflio/',
-  description: 'Senior Android engineer. 15+ apps delivered, 11 published across KSA, Egypt and UAE, 60K+ downloads.',
-  summary:     '15+ apps delivered, 11 published. 60K+ downloads.'
-};
+/* SITE DATA — generated from site.config.json by `node build.mjs`. Do not edit here: edit site.config.json and rebuild. */
+window.SITE=/*SITE:DATA*/{"name":"Abdulrahman Mostafa Hassan","initials":"AM","url":"https://abdulrahmanmhsn.github.io/portoflio/","timezone":"Africa/Cairo","role":{"en":"Senior Mobile Engineer","ar":"مهندس تطبيقات موبايل سينيور"},"description":"Senior Android engineer. 15+ apps delivered, 11 published across KSA, Egypt and UAE, 60K+ downloads.","summary":"15+ apps delivered, 11 published. 60K+ downloads.","stats":{"apps":15,"published":11,"years":6,"markets":3,"downloads":"60K+","downloadsAr":"60 ألف"},"ar":{"role":"مهندس تطبيقات موبايل سينيور","ft_a":"مهندس تطبيقات موبايل","lede":"مهندس أندرويد بخبرة تتجاوز 6 سنوات في بناء تطبيقات عالية الجودة بـ Kotlin و Jetpack Compose والبنية النظيفة والوحدات المتعددة. سلّمت أكثر من 15 تطبيقًا (11 منشورًا) في السعودية ومصر والإمارات، بأكثر من 60 ألف تحميل.","markets_l":"السعودية · مصر · الإمارات","cairo":"الجيزة"}}/*SITE:END*/;
 (function(){
   var S=window.SITE,w=S.name.trim().split(/\s+/);
   S.initials=S.initials||(w[0].charAt(0)+w[w.length-1].charAt(0)).toUpperCase();
-  S.title=S.name+' \u2014 '+S.role;
+  S.title=S.name+' \u2014 '+S.role.en;
   function meta(sel,val){var m=document.querySelector(sel);if(m)m.setAttribute('content',val)}
   function apply(){
     document.title=S.title;
@@ -41,19 +28,19 @@ window.SITE={
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',apply);else apply();
 })();
 </script>
-<title>Abdulrahman Mostafa Hassan — Senior Android Engineer</title>
+<title>Abdulrahman Mostafa Hassan — Senior Mobile Engineer</title>
 <meta name="description" content="Senior Android engineer. 15+ apps delivered, 11 published across KSA, Egypt and UAE, 60K+ downloads.">
 <meta name="theme-color" content="#0B0D10" id="metaTheme">
 <meta name="color-scheme" content="dark light">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com https://*.firebaseapp.com; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'">
-<meta property="og:title" content="Abdulrahman Mostafa Hassan — Senior Android Engineer">
+<meta property="og:title" content="Abdulrahman Mostafa Hassan — Senior Mobile Engineer">
 <meta property="og:description" content="15+ apps delivered, 11 published. 60K+ downloads.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://abdulrahmanmhsn.github.io/portoflio/">
 <meta property="og:site_name" content="Abdulrahman Mostafa Hassan">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Abdulrahman Mostafa Hassan — Senior Android Engineer">
+<meta name="twitter:title" content="Abdulrahman Mostafa Hassan — Senior Mobile Engineer">
 <meta name="twitter:description" content="15+ apps delivered, 11 published. 60K+ downloads.">
 <link id="favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2334D399'/%3E%3Cstop offset='1' stop-color='%2310B981'/%3E%3C/linearGradient%3E%3ClinearGradient id='s' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='.35' stop-color='%23fff' stop-opacity='0'/%3E%3Cstop offset='.5' stop-color='%23fff' stop-opacity='.35'/%3E%3Cstop offset='.65' stop-color='%23fff' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url%28%23g%29'/%3E%3Crect width='64' height='64' rx='16' fill='url%28%23s%29'/%3E%3Ctext x='32' y='42' font-family='Arial%2CHelvetica%2Csans-serif' font-size='25' font-weight='800' letter-spacing='-0.5' fill='%2304261A' text-anchor='middle'%3EAH%3C/text%3E%3C/svg%3E">
 <script src="/img/p/manifest.js"></script>
@@ -605,7 +592,7 @@ img{-webkit-user-drag:none;user-select:none}
       <b class="sp-tile ini" data-site="initials">AM</b>
     </div>
     <div class="sp-name" aria-label="Abdulrahman Mostafa Hassan"><span aria-hidden="true" style="--i:0">A</span><span aria-hidden="true" style="--i:1">b</span><span aria-hidden="true" style="--i:2">d</span><span aria-hidden="true" style="--i:3">u</span><span aria-hidden="true" style="--i:4">l</span><span aria-hidden="true" style="--i:5">r</span><span aria-hidden="true" style="--i:6">a</span><span aria-hidden="true" style="--i:7">h</span><span aria-hidden="true" style="--i:8">m</span><span aria-hidden="true" style="--i:9">a</span><span aria-hidden="true" style="--i:10">n</span><span class="gap" aria-hidden="true"></span><span aria-hidden="true" style="--i:12">M</span><span aria-hidden="true" style="--i:13">o</span><span aria-hidden="true" style="--i:14">s</span><span aria-hidden="true" style="--i:15">t</span><span aria-hidden="true" style="--i:16">a</span><span aria-hidden="true" style="--i:17">f</span><span aria-hidden="true" style="--i:18">a</span><span class="gap" aria-hidden="true"></span><span aria-hidden="true" style="--i:20">H</span><span aria-hidden="true" style="--i:21">a</span><span aria-hidden="true" style="--i:22">s</span><span aria-hidden="true" style="--i:23">s</span><span aria-hidden="true" style="--i:24">a</span><span aria-hidden="true" style="--i:25">n</span></div>
-    <div class="sp-sub">Senior Android Engineer</div>
+    <div class="sp-sub" data-site="role">Senior Mobile Engineer</div>
     <div class="sp-bar"><i id="spBar"></i></div>
   </div>
 </div>
@@ -671,7 +658,7 @@ img{-webkit-user-drag:none;user-select:none}
         <div>
           <span class="pill acc"><span class="dot"></span><span data-i18n="badge">Available for new projects</span></span>
           <h1><span data-i18n="h1_a">I design &amp; ship</span> <em><span data-i18n="h1_b">mobile apps</span><svg viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9C50 3 150 3 198 7"/></svg></em> <span data-i18n="h1_c">that stay live on the stores.</span></h1>
-          <p class="lede" id="lede" data-i18n="lede">Android engineer with 5+ years of experience building high-quality apps with Kotlin, Jetpack Compose, Clean Architecture and multi-module design. 15+ apps delivered (11 published) across KSA, Egypt and UAE, with 60K+ downloads.</p>
+          <p class="lede" id="lede" data-i18n="lede" data-site="lede">Android engineer with 6+ years of experience building high-quality apps with Kotlin, Jetpack Compose, Clean Architecture and multi-module design. 15+ apps delivered (11 published) across KSA, Egypt and UAE, with 60K+ downloads.</p>
         </div>
         <div class="cta">
           <a class="btn btn-p" href="#work"><span data-i18n="cta_work">See my work</span><svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -684,18 +671,18 @@ img{-webkit-user-drag:none;user-select:none}
         <div class="avatar" id="avatar"><i class="av-ring" aria-hidden="true"></i><i class="av-ring r2" aria-hidden="true"></i><span class="ini" data-site="initials">AM</span></div>
         <div>
           <div class="me-name" data-site="name">Abdulrahman Mostafa Hassan</div>
-          <div class="me-role" data-i18n="role">Senior Android Engineer</div>
+          <div class="me-role" data-i18n="role" data-site="role">Senior Mobile Engineer</div>
         </div>
         <div class="me-row">
-          <span data-i18n="markets_l">KSA · Egypt · UAE</span>
-          <span><span data-i18n="cairo">Giza</span> · <b id="clock">--:--</b></span>
+          <span data-i18n="markets_l" data-site="markets">KSA · Egypt · UAE</span>
+          <span><span data-i18n="cairo" data-site="city">Giza</span> · <b id="clock">--:--</b></span>
         </div>
       </div>
 
-      <div class="card b-stat enter lift" style="--d:.25s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><div class="n"><span class="count" data-to="15">0</span><sup>+</sup></div><div class="l" data-i18n="st_apps">Apps delivered</div></div>
-      <div class="card b-stat enter lift" style="--d:.32s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></span><div class="n"><span class="count" data-to="11">0</span></div><div class="l" data-i18n="st_live">Live on the stores</div></div>
-      <div class="card b-stat enter lift" style="--d:.39s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div class="n"><span class="count" data-to="5">0</span><sup>+</sup></div><div class="l" data-i18n="st_years">Years of Android</div></div>
-      <div class="card b-stat enter lift" style="--d:.46s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div class="n"><span class="count" data-to="3">0</span></div><div class="l" data-i18n="st_markets">Markets served</div></div>
+      <div class="card b-stat enter lift" style="--d:.25s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><div class="n"><span class="count" data-to="15" data-site-stat="apps">0</span><sup>+</sup></div><div class="l" data-i18n="st_apps">Apps delivered</div></div>
+      <div class="card b-stat enter lift" style="--d:.32s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8z"/></svg></span><div class="n"><span class="count" data-to="11" data-site-stat="published">0</span></div><div class="l" data-i18n="st_live">Live on the stores</div></div>
+      <div class="card b-stat enter lift" style="--d:.39s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div class="n"><span class="count" data-to="6" data-site-stat="years">0</span><sup>+</sup></div><div class="l" data-i18n="st_years">Years of Android</div></div>
+      <div class="card b-stat enter lift" style="--d:.46s"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span><div class="n"><span class="count" data-to="3" data-site-stat="markets">0</span></div><div class="l" data-i18n="st_markets">Markets served</div></div>
 
       <div class="card b-logos enter" style="--d:.55s" id="logoStrip" hidden>
         <span class="lbl" data-i18n="shipped">Recently shipped</span>
@@ -780,7 +767,7 @@ img{-webkit-user-drag:none;user-select:none}
   <div class="wrap">
     <div class="f-big rv" data-i18n="ft_big">Built to ship.</div>
     <div class="f-in">
-      <span>© <span id="year"></span> <span data-site="name">Abdulrahman Mostafa Hassan</span> · <span data-i18n="ft_a">Senior Android Engineer</span></span>
+      <span>© <span id="year"></span> <span data-site="name">Abdulrahman Mostafa Hassan</span> · <span data-i18n="ft_a" data-site="footerRole">Senior Android Engineer</span></span>
       <a href="#top" class="btn btn-g btn-sm" id="footTop" data-i18n="top">Back to top ↑</a>
     </div>
   </div>
@@ -861,6 +848,7 @@ const EN={}, AR={
   details:"عرض التفاصيل",about:"عن التطبيق",screens:"لقطات الشاشة",platforms:"المنصات",category:"التصنيف",tech:"التقنيات",updated:"آخر تحديث",
   source:"الكود المصدري",share:"مشاركة",copied:"تم نسخ الرابط ✓",zoom:"اضغط للتكبير"
 };
+if(window.SITE&&SITE.ar)Object.assign(AR,SITE.ar);
 Object.assign(EN,{all:"All",more:"Show all projects",less:"Show less",shots:"shots",
   details:"View details",about:"About the app",screens:"Screenshots",platforms:"Platforms",category:"Category",tech:"Built with",updated:"Last updated",
   source:"Source code",share:"Share",copied:"Link copied ✓",zoom:"Tap to zoom",
@@ -941,7 +929,7 @@ function countUp(){$$('.count').forEach((el,i)=>{const to=+el.dataset.to,t0=perf
   (function f(t){const p=Math.max(0,Math.min((t-t0)/D,1));el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(performance.now())})}
 new MutationObserver((m,o)=>{if(document.body.classList.contains('ready')){countUp();o.disconnect()}}).observe(document.body,{attributes:true,attributeFilter:['class']});
 /* Cairo clock */
-const clk=()=>{$('#clock').textContent=new Intl.DateTimeFormat(lang()==='ar'?'ar-EG':'en-US',{hour:'numeric',minute:'2-digit',timeZone:'Africa/Cairo'}).format(new Date())};clk();setInterval(clk,15000);
+const clk=()=>{$('#clock').textContent=new Intl.DateTimeFormat(lang()==='ar'?'ar-EG':'en-US',{hour:'numeric',minute:'2-digit',timeZone:(window.SITE&&SITE.timezone)||'Africa/Cairo'}).format(new Date())};clk();setInterval(clk,15000);
 $('#year').textContent=new Date().getFullYear();
 /* nav: hide on scroll down, show on up; progress bar; active link; back-to-top */
 let lastY=scrollY;
@@ -1180,7 +1168,7 @@ if(lang()==='ar')applyLang();
       if(v.aboutText?.ar)AR.lede=esc(v.aboutText.ar);
       $('#lede').innerHTML=T('lede');
       const photo=safeUrl(v.portfolioImage||v.personalImage||v.heroImageUrl);
-      if(photo){const im=new Image();im.alt=(window.SITE&&SITE.name)||'Abdulrahman Mostafa Hassan';im.decoding='async';im.onload=()=>im.classList.add('ok');im.src=photo;$('#avatar').appendChild(im)}
+      if(photo){const im=new Image();im.alt=(window.SITE&&SITE.name)||'';im.decoding='async';im.onload=()=>im.classList.add('ok');im.src=photo;$('#avatar').appendChild(im)}
       
       if(v.phone){let d=String(v.phone).replace(/\D/g,'').replace(/^0+/,'');if(!d.startsWith('20'))d='20'+d;
         if(/^\d{10,15}$/.test(d)){$$('.wa-link').forEach(a=>a.href='https://wa.me/'+d);$('#callBtn').href='tel:+'+d}}

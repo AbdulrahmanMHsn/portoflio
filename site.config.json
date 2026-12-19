@@ -1,0 +1,36 @@
+{
+  "name": "Abdulrahman Mostafa Hassan",
+  "initials": "AM",
+  "url": "https://abdulrahmanmhsn.github.io/portoflio/",
+  "timezone": "Africa/Cairo",
+  "role": {
+    "en": "Senior Mobile Engineer",
+    "ar": "مهندس تطبيقات موبايل سينيور"
+  },
+  "footerRole": {
+    "en": "Senior Android Engineer",
+    "ar": "مهندس تطبيقات موبايل"
+  },
+  "description": "Senior Android engineer. {apps}+ apps delivered, {published} published across KSA, Egypt and UAE, {downloads} downloads.",
+  "summary": "{apps}+ apps delivered, {published} published. {downloads} downloads.",
+  "lede": {
+    "en": "Android engineer with {years}+ years of experience building high-quality apps with Kotlin, Jetpack Compose, Clean Architecture and multi-module design. {apps}+ apps delivered ({published} published) across KSA, Egypt and UAE, with {downloads} downloads.",
+    "ar": "مهندس أندرويد بخبرة تتجاوز {years} سنوات في بناء تطبيقات عالية الجودة بـ Kotlin و Jetpack Compose والبنية النظيفة والوحدات المتعددة. سلّمت أكثر من {apps} تطبيقًا ({published} منشورًا) في السعودية ومصر والإمارات، بأكثر من {downloadsAr} تحميل."
+  },
+  "markets": {
+    "en": "KSA · Egypt · UAE",
+    "ar": "السعودية · مصر · الإمارات"
+  },
+  "city": {
+    "en": "Giza",
+    "ar": "الجيزة"
+  },
+  "stats": {
+    "apps": 15,
+    "published": 11,
+    "years": 6,
+    "markets": 3,
+    "downloads": "60K+",
+    "downloadsAr": "60 ألف"
+  }
+}

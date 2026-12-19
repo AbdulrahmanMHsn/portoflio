@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Portfolio Admin — Abdulrahman Mostafa Hassan</title>
 <script>
-/* ===== ADMIN CONFIG — change the name HERE only ===== */
-window.SITE={name:'Abdulrahman Mostafa Hassan',initials:'AM'};
+/* SITE DATA — generated from site.config.json by `node build.mjs`. Do not edit here. */
+window.SITE=/*SITE:DATA*/{"name":"Abdulrahman Mostafa Hassan","initials":"AM","url":"https://abdulrahmanmhsn.github.io/portoflio/","timezone":"Africa/Cairo","role":{"en":"Senior Mobile Engineer","ar":"مهندس تطبيقات موبايل سينيور"},"description":"Senior Android engineer. 15+ apps delivered, 11 published across KSA, Egypt and UAE, 60K+ downloads.","summary":"15+ apps delivered, 11 published. 60K+ downloads.","stats":{"apps":15,"published":11,"years":6,"markets":3,"downloads":"60K+","downloadsAr":"60 ألف"},"ar":{"role":"مهندس تطبيقات موبايل سينيور","ft_a":"مهندس تطبيقات موبايل","lede":"مهندس أندرويد بخبرة تتجاوز 6 سنوات في بناء تطبيقات عالية الجودة بـ Kotlin و Jetpack Compose والبنية النظيفة والوحدات المتعددة. سلّمت أكثر من 15 تطبيقًا (11 منشورًا) في السعودية ومصر والإمارات، بأكثر من 60 ألف تحميل.","markets_l":"السعودية · مصر · الإمارات","cairo":"الجيزة"}}/*SITE:END*/;
 (function(){
   SITE.adminTitle='Portfolio Admin \u2014 '+SITE.name;document.title=SITE.adminTitle;
   document.addEventListener('DOMContentLoaded',function(){
@@ -910,7 +910,7 @@ const firebaseConfig = {
 const app=initializeApp(firebaseConfig);
 const auth=getAuth(app);
 const db=getFirestore(app);
-/* badge initials come from the name in settings (public read), e.g. "Abdulrahman Mostafa Hassan" -> AH */
+/* badge initials come from the name in settings (public read), unless SITE.initials is set */
 const initialsOf=n=>{const w=String(n||'').trim().split(/\s+/).filter(Boolean);return w.length?((w[0][0]||'')+(w.length>1?w[w.length-1][0]:'')).toUpperCase():''};
 const applyInitials=n=>{const i=(window.SITE&&SITE.initials)||initialsOf(n);if(i)document.querySelectorAll('.ini').forEach(e=>e.textContent=i);
   const w=String(n||'').trim().split(/\s+/).filter(Boolean);
